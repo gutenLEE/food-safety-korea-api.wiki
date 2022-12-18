@@ -83,6 +83,48 @@
 6 | PRDLST_DCNM | 유형
 7 | RAWMTRL_NM | 원재료명
 
+## 3.3 식품(첨가물)품목제조보고
+- 요청인자
+
+
+번호 | 변수명 | 타입 | 변수설명 | 값설명
+-- | -- | -- | -- | --
+1 | keyId | STRING(필수) | 인증키 | OepnAPI 에서 발급된 인증키
+2 | serviceId | STRING(필수) | 서비스명 | 요청대상인 해당 서비스명
+3 | dataType | STRING(필수) | 요청파일 타입 | xml : xml파일 , json : json파일
+4 | startIdx | STRING(필수) | 요청시작위치 | 정수입력
+5 | endIdx | STRING(필수) | 요청종료위치 | 정수입력
+6 | CHNG_DT | STRING(선택) | 변경일자(YYYYMMDD) | 변경일자 기준 이후 자료를 출력한다.정수입력 : 20170101 (2017년 1월 1일)
+7 | PRDLST_REPORT_NO | STRING(선택) | 품목제조번호 | 추가 파라미터값
+8 | BSSH_NM | STRING(선택) | 업소명 | 추가 파라미터값
+9 | PRDLST_NM | STRING(선택) | 제품명 | 추가 파라미터값
+10 | LCNS_NO | STRING(선택) | 인허가번호 | 추가 파라미터값
+11 | PRMS_DT | STRING(선택) | 보고일자 | 추가 파라미터값
+12 | PRDLST_DCNM | STRING(선택) | 품목유형 | 추가 파라미터값
+
+
+- 출력항목
+
+
+번호 | 항목 | 설명
+-- | -- | --
+1 | LCNS_NO | 인허가번호
+2 | BSSH_NM | 업소명
+3 | PRDLST_REPORT_NO | 품목제조번호
+4 | PRMS_DT | 허가일자
+5 | PRDLST_NM | 제품명
+6 | PRDLST_DCNM | 유형
+7 | PRODUCTION | 생산종료여부
+8 | HIENG_LNTRT_DVS_NM | 고열량저영양식품여부
+9 | CHILD_CRTFC_YN | 어린이기호식품품질인증여부
+10 | POG_DAYCNT | 유통/소비기한
+11 | LAST_UPDT_DTM | 최종수정일자
+12 | INDUTY_CD_NM | 업종
+13 | QLITY_MNTNC_TMLMT_DAYCNT | 품질유지기한일수
+14 | USAGE | 용법
+15 | PRPOS | 용도
+
+
 
 ## 4. 건강기능식품 전문.벤처제조업인허가 현황
 - 요청인자
