@@ -64,8 +64,11 @@
 12 | PRMS_DT | STRING(선택) | 보고일자 | 추가 파라미터값
 
 - 출력항목
-1 | LCNS_NO | 인허가번호
+<div class="list-container" style="box-sizing: border-box; margin: 0px; padding: 0px; border-width: 2px 0px 0px; border-top-style: solid; border-right-style: initial; border-bottom-style: initial; border-left-style: initial; border-top-color: rgb(66, 66, 82); border-right-color: initial; border-bottom-color: initial; border-left-color: initial; border-image: initial; font-size: 15px; color: rgb(17, 17, 17); font-family: &quot;Nanum Gothic&quot;, &quot;맑은 고딕&quot;, &quot;Malgun Gothic&quot;, &quot;Apple Gothic&quot;, Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: -0.75px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="tab-content" style="box-sizing: border-box; margin: 0px; padding: 0px; border: 0px; font-size: 15px;"><div class="tab-pane fade active in" id="tab3" style="box-sizing: border-box; margin: 0px; padding: 0px; border: 0px; font-size: 15px; display: block;"><section style="box-sizing: border-box; margin: 45px 0px 0px; padding: 0px; border: 0px; font-size: 15px; display: block;"><div class="tab-content" style="box-sizing: border-box; margin: 0px; padding: 0px; border: 0px; font-size: 15px;"><div class="tab-pane fade in active" id="view-item" style="box-sizing: border-box; margin: 0px; padding: 0px; border: 0px; font-size: 15px; display: block;">
+
+번호 | 항목 | 설명
 -- | -- | --
+1 | LCNS_NO | 인허가번호
 2 | BSSH_NM | 업소명
 3 | PRDLST_REPORT_NO | 품목제조번호
 4 | PRMS_DT | 보고일자
@@ -73,5 +76,12 @@
 6 | PRDLST_DCNM | 유형
 7 | RAWMTRL_NM | 원재료명
 
-
+</div></div></section></div></div></div><div class="board-footer" style="box-sizing: border-box; margin: 0px 0px 30px; padding: 0px; border: 0px; font-size: 15px; text-align: center; color: rgb(17, 17, 17); font-family: &quot;Nanum Gothic&quot;, &quot;맑은 고딕&quot;, &quot;Malgun Gothic&quot;, &quot;Apple Gothic&quot;, Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: -0.75px; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="api_btn_area taR" style="box-sizing: border-box; margin: 25px 0px 0px; padding: 0px; border: 0px; font-size: 15px; text-align: right !important;"><a href="javascript:fn_moveToDataList();" class="api_btn1 gray" role="button" style="box-sizing: border-box; margin: 0px; padding: 13px 30px 17px; border: 0px; font-size: 18px; text-decoration: inherit; color: rgb(255, 255, 255); display: inline-block; background: rgb(150, 155, 156); line-height: 18px;">목록</a></div></div>번호	항목	설명
+1	LCNS_NO	인허가번호
+2	BSSH_NM	업소명
+3	PRDLST_REPORT_NO	품목제조번호
+4	PRMS_DT	보고일자
+5	PRDLST_NM	품목명
+6	PRDLST_DCNM	유형
+7	RAWMTRL_NM	원재료명
 
