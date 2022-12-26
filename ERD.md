@@ -9,4 +9,4 @@
 
 ## 2022.12.26
 - request_history 테이블과 api response 테이블 참조 관계 중간 테이블을 생성함. 
-![식품안전나라api (1)](https://user-images.githubusercontent.com/61870748/209555967-3f46cfff-5081-4a01-ac1e-db552d380054.png)
+![식품안전나라api (2)](https://user-images.githubusercontent.com/61870748/209556426-a025dde8-9a42-42b3-8b91-89186664df1e.png)
