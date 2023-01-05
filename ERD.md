@@ -18,4 +18,5 @@ API 요청 정보와 원재료 정보를 조인하는 것보다는 품목 제조
 사용자 입장에서 다시 생각해봤음. 사용자는 주로 원재료 아니면 기업명으로 검색 기능을 주로 사용할 것이다.  
 앞서서는 API 기준으로 테이블을 설계했는데 착오였다.
 
-![image](https://user-images.githubusercontent.com/61870748/210787729-ccfa61c4-cf53-4b12-9813-3aade2f7f784.png)
+![image](https://user-images.githubusercontent.com/61870748/210788942-0bd22196-37a1-4018-bd44-6593f6ee2f75.png)
+
