@@ -19,4 +19,5 @@ API 요청 정보와 원재료 정보를 조인하는 것보다는 품목 제조
 앞서서는 API 기준으로 테이블을 설계했는데 착오였다.
 
 ![image](https://user-images.githubusercontent.com/61870748/210788942-0bd22196-37a1-4018-bd44-6593f6ee2f75.png)
+![식품안전나라api - Entity relationship diagram example (UML notation)](https://user-images.githubusercontent.com/61870748/210792254-cf67cc9e-7126-481c-9226-bb3ddaaca929.jpeg)
 
