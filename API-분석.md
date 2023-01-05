@@ -127,7 +127,7 @@
 
 
 
-## 5. 건강기능식품 전문.벤처제조업인허가 현황
+## 5. [건강기능식품 전문. 벤처제조업인허가 현황](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=656&show_cnt=10&start_idx=1&svc_no=I-0020&svc_type_cd=API_TYPE06)
 - 요청인자
 
 번호 | 변수명 | 타입 | 변수설명 | 값설명
