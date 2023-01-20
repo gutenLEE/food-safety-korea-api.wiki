@@ -84,7 +84,7 @@
 6 | PRDLST_DCNM | 유형
 7 | RAWMTRL_NM | 원재료명
 
-## 4.1 식품(첨가물)품목제조보고
+## [4.1 식품(첨가물)품목제조보고](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=656&show_cnt=10&start_idx=1&svc_no=I1250&svc_type_cd=API_TYPE06)
 - 요청인자
 
 
